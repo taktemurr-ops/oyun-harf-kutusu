@@ -16,7 +16,7 @@ dependencies:
   kelime_motoru:
     git:
       url: https://github.com/taktemurr-ops/kelime-motoru
-      ref: 457adcb836704aafea8028f531ac28503f59f1f5
+      ref: 9e6f635eebe133430998126a41d02ada225c0a50
 
 dev_dependencies:
   flutter_test:
